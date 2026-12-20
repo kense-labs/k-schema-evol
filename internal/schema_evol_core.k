@@ -1,4 +1,4 @@
-namespace core;
+namespace schema_evol_core;
 
 import std;
 

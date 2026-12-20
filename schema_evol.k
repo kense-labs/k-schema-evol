@@ -1,7 +1,7 @@
 namespace schema_evol;
 
 import std;
-import .internal.core;
+import .internal.schema_evol_core;
 
 struct FieldDef {
     name:        u8[..23] = "",
@@ -53,7 +53,7 @@ fn compare_schema(old_s: SchemaDef&, new_s: SchemaDef&, rep: EvolReport&) -> i64
         if j < 0 {
             breaks += 1;
             if reason == 0 { reason = 1; }
-        } else if !core::types_compatible(old_f.ftype[..], new_s.fields[j].ftype[..]) {
+        } else if !schema_evol_core::types_compatible(old_f.ftype[..], new_s.fields[j].ftype[..]) {
             breaks += 1;
             if reason == 0 { reason = 2; }
         }

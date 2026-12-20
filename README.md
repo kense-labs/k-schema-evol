@@ -1,6 +1,6 @@
 # k-schema-evol
 
-K0396 · 兼容性差异检查 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0396 · 兼容性差异检查 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 向后兼容性演进差异检查器，对比旧版与新版契约字段集，精确识别并阻断破坏性改动（删除字段、类型变更、新增无默认值必填字段）。
 
@@ -11,7 +11,7 @@ K0396 · 兼容性差异检查 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import schema_evol;`：
 
 ```sh
-k add kense-labs/k-schema-evol --version "^0.1.0"
+k add kense-labs/k-schema-evol --version "^0.1.1"
 k lock
 k audit
 ```

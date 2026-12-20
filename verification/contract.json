@@ -1,0 +1,8 @@
+{
+  "scope": "向后兼容性演进差异检查器，对比旧版与新版契约字段集，精确识别并阻断破坏性改动（删除字段、类型变更、新增无默认值必填字段）。",
+  "domain": "覆盖新增可选字段（兼容）、新增必填字段（破坏）、字段删除（破坏）与类型变更（破坏）共 32 组样本。",
+  "mutant": [
+    "if new_f.required && !new_f.has_default {",
+    "if new_f.required && !new_f.has_default && false {"
+  ]
+}

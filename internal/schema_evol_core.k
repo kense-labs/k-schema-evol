@@ -2,7 +2,7 @@ namespace schema_evol_core;
 
 import std;
 
-fn types_compatible(old_t: const u8[:], new_t: const u8[:]) -> bool {
+inline fn types_compatible(old_t: const u8[:], new_t: const u8[:]) -> bool {
     if old_t == new_t {
         return true;
     }
